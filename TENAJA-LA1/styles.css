@@ -1,0 +1,45 @@
+/* Header styling */
+header {
+  background-color: lightblue;
+  text-align: center;
+  padding: 20px;
+}
+
+/* Navigation menu using Flexbox */
+nav ul {
+  list-style: none;
+  display: flex;
+  justify-content: space-evenly;
+  padding: 0;
+}
+
+nav a {
+  text-decoration: none;
+}
+
+/* Projects section using CSS Grid */
+#project {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 20px;
+  padding: 20px;
+}
+
+/* Make the title span both columns */
+#project h2 {
+  grid-column: 1 / -1;
+}
+
+/* Footer styling */
+footer {
+  background-color: lightgray;
+  text-align: center;
+  padding: 15px;
+}
+
+/* Responsive layout for mobile */
+@media (max-width: 768px) {
+  #project {
+    grid-template-columns: 1fr;
+  }
+} 
